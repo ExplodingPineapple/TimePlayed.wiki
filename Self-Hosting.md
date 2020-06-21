@@ -19,7 +19,7 @@ Be aware that you will need some experience with MySQL and your provided hosting
 <ol>
 <li>If not already installed, <a href="https://git-scm.com/downloads">install Git</a> on your computer</li>
 <li>Open your (git) command line, and enter the directory you would like to install the bot in (most commonly using <code>cd (folder name)</code>)</li>
-<li>Run the command <code>git clone https://github.com/xVaql/TimePlayed.git</code></li>
+<li>Run the command <code>git clone https://github.com/ExplodingPineapple/TimePlayed.git</code></li>
 </ol>
 Now you've downloaded the bot code. You will however need a few more dependencies to get the bot started.
 <h2 id="dependencies">Downloading dependencies</h2>
@@ -77,5 +77,4 @@ Now we're going to invite the bot
 <li>Copy and paste the link into your browser and invite your bot</li>
 </ol>
 
-That should be it! If everything went right, you should now be able to run TimePlayed commands in your server, and enjoy premium features.
-If you experienced any trouble during this tuturial, please let me know in my <a href="http://support.timeplayed.xyz">support server</a> and I will help you whenever I can.
+That should be it! If everything went right, you should now be able to run TimePlayed commands in your server
